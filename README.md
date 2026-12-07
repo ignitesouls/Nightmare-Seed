@@ -317,6 +317,7 @@ The solo leaderboard is ordered by total deaths, from lowest to highest.
 | 47 | Walferdia | 2624 | 104:40:00 |
 | 48 | Hoschi\* | 2633 | 109:00:00 |
 | 49 | MrDrRaven* | 3127 | 106:06:50 |
+| 50 | krokoboss\* | 3474 | 215:23:49 |
 
 ---
 

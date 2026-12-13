@@ -309,7 +309,7 @@ The solo leaderboard is ordered by total deaths, from lowest to highest.
 | 39 | iiALM7trf\* | 1685 | 94:38:07 |
 | 40 | Lorian | 1702 | 59:48:07 |
 | 41 | Yaaz\* | 1741 | 76:44:39 |
-| 42 | TomahZz\* | 1741 | 88:27:39 |
+| 42 | TomahZz (TREU)\* | 1741 | 88:27:39 |
 | 43 | Rony | 1834 | 85:00:00 |
 | 44 | serfanoff\* | 1943 | 78:31:30 |
 | 45 | sheesh\* | 1963 | 75:19:22 |
